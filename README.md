@@ -64,6 +64,3 @@ python -m streamlit run app.py
 | **REM Duration** | `T` | 1 - 60 | Extrapolated REM duration in minutes |
 
 ---
-**Application ID:** `PMRBP-5037689`  
-**Core Discipline:** Neuroscience & Behavioural Engineering  
-**System Status:** `100% Guardrailed`
