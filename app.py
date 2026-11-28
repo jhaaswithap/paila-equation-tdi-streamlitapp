@@ -12,7 +12,7 @@ st.markdown("---")
 # --- SIDEBAR: SYSTEM INFORMATION ---
 st.sidebar.header("🔬 System Metrics")
 st.sidebar.markdown("**Inventor:** Ms. Paila Jhaaswitha")
-st.sidebar.markdown("**Application ID:** PMRBP-5037689")
+st.sidebar.markdown("**Submitted for Pradhan Mantri Rashtriya Bal Puraskar (PMRBP) – Science and Technology Category")
 st.sidebar.markdown("**Core Field:** Neuroscience & Behavioural Engineering")
 
 # --- MODE SELECTION ---
